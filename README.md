@@ -7,7 +7,6 @@
 <img width="1600" height="1745" alt="04-home-to-fast-full-points" src="https://github.com/user-attachments/assets/8120f946-7303-4372-9252-ed218facdb12" />
 <img width="1600" height="1983" alt="03-ticket-summary" src="https://github.com/user-attachments/assets/67dc1a4a-366b-4419-8efa-4651711bb2b6" />
 <img width="1600" height="1641" alt="02-fast-to-home-result" src="https://github.com/user-attachments/assets/aacdb6df-0128-43e8-92c1-079557a0ca6f" />
-<img width="1600" height="1011" alt="01-home" src="https://github.com/user-attachments/assets/06c59533-f11f-4ef4-bc1e-ee8a0c9c8b29" />
 <div align="center">
  
 <img src="assets/images/routemate-icon.svg" alt="RouteMate logo" width="140" />
@@ -27,7 +26,7 @@ Pick your stop, and RouteMate compares the university **Point Service** with the
  
 [Live Demo](https://YOUR-USERNAME.github.io/RouteMate/) · [Report a Bug](../../issues) · [Request a Feature](../../issues)
  
-<img src="docs/screenshots/01-home.png" alt="RouteMate home page" width="900" />
+<img width="1600" height="1011" alt="01-home" src="https://github.com/user-attachments/assets/06c59533-f11f-4ef4-bc1e-ee8a0c9c8b29" />
  
 </div>
  

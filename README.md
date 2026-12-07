@@ -1,6 +1,6 @@
 <div align="center">
  
-<img width="512" height="512" alt="routemate-logo" src="https://github.com/user-attachments/assets/46cb92a8-67e3-4778-acff-aef589e37ccb" />
+<img width="200" height="200" alt="routemate-logo" src="https://github.com/user-attachments/assets/46cb92a8-67e3-4778-acff-aef589e37ccb" />
  
 # RouteMate
  

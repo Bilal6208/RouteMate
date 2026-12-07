@@ -1,12 +1,3 @@
-<img width="790" height="4636" alt="10-mobile" src="https://github.com/user-attachments/assets/5ed77968-fd37-457c-86c2-4bb0e0d868f2" />
-<img width="1600" height="1085" alt="09-help" src="https://github.com/user-attachments/assets/15074ae7-defa-486a-af06-1dc5882119ca" />
-<img width="1600" height="1515" alt="08-account" src="https://github.com/user-attachments/assets/6d81a07b-c149-475e-9efb-46a3b9a1ff6c" />
-<img width="1600" height="2078" alt="07-red-bus" src="https://github.com/user-attachments/assets/4f507bfd-442a-4a82-a7bd-bcbddedaed47" />
-<img width="1600" height="1488" alt="06-point-service" src="https://github.com/user-attachments/assets/9a36a9e3-a23d-4fe3-aa45-bfd15ee970ea" />
-<img width="1600" height="1835" alt="05-other-place-search" src="https://github.com/user-attachments/assets/22c5198d-478c-4128-befa-9ff2c4073458" />
-<img width="1600" height="1745" alt="04-home-to-fast-full-points" src="https://github.com/user-attachments/assets/8120f946-7303-4372-9252-ed218facdb12" />
-<img width="1600" height="1983" alt="03-ticket-summary" src="https://github.com/user-attachments/assets/67dc1a4a-366b-4419-8efa-4651711bb2b6" />
-<img width="1600" height="1641" alt="02-fast-to-home-result" src="https://github.com/user-attachments/assets/aacdb6df-0128-43e8-92c1-079557a0ca6f" />
 <div align="center">
  
 <img src="assets/images/routemate-icon.svg" alt="RouteMate logo" width="140" />
@@ -85,49 +76,49 @@ Students at FAST travel from every corner of Karachi. The university runs **Poin
  
 ### Home: pick where you are starting from
  
-<p align="center"><img src="docs/screenshots/01-home.png" alt="Home page" width="900" /></p>
+<img width="1600" height="1011" alt="01-home" src="https://github.com/user-attachments/assets/06c59533-f11f-4ef4-bc1e-ee8a0c9c8b29" />
  
 ### Recommendation: Point Service wins (FAST to Water Pump)
  
 Point **D4** serves Water Pump for Rs. 80 with 7 seats left, so it is marked **Best choice**. The Red Bus alternative (Route 9 to Tower, then Route 4) costs Rs. 100.
- 
-<p align="center"><img src="docs/screenshots/02-fast-to-home-result.png" alt="Recommendation result" width="900" /></p>
- 
+
+<img width="1600" height="1641" alt="02-fast-to-home-result" src="https://github.com/user-attachments/assets/aacdb6df-0128-43e8-92c1-079557a0ca6f" />
+
 ### Ticket request summary
  
-<p align="center"><img src="docs/screenshots/03-ticket-summary.png" alt="Ticket request summary" width="900" /></p>
+ <img width="1600" height="1983" alt="03-ticket-summary" src="https://github.com/user-attachments/assets/67dc1a4a-366b-4419-8efa-4651711bb2b6" />
  
 ### Point is full: automatic Red Bus fallback (Home to FAST from Gulshan e Hadeed)
  
 Point **F9** is full, so RouteMate recommends Red Bus Route 9 directly to FAST.
  
-<p align="center"><img src="docs/screenshots/04-home-to-fast-full-points.png" alt="Point full, Red Bus fallback" width="900" /></p>
+<img width="1600" height="1745" alt="04-home-to-fast-full-points" src="https://github.com/user-attachments/assets/8120f946-7303-4372-9252-ed218facdb12" />
  
 ### Search by typing and a Red Bus change-over
  
 Typing a place such as `malir` finds a matching stop. No Point goes there, so the Red Bus plan includes a change from Route 9 to another route.
  
-<p align="center"><img src="docs/screenshots/05-other-place-search.png" alt="Other place search" width="900" /></p>
+<img width="1600" height="1835" alt="05-other-place-search" src="https://github.com/user-attachments/assets/22c5198d-478c-4128-befa-9ff2c4073458" />
  
 ### Point Service information
  
-<p align="center"><img src="docs/screenshots/06-point-service.png" alt="Point Service page" width="900" /></p>
+<img width="1600" height="1488" alt="06-point-service" src="https://github.com/user-attachments/assets/9a36a9e3-a23d-4fe3-aa45-bfd15ee970ea" />
  
 ### Red Bus information
  
-<p align="center"><img src="docs/screenshots/07-red-bus.png" alt="Red Bus page" width="900" /></p>
+<img width="1600" height="2078" alt="07-red-bus" src="https://github.com/user-attachments/assets/4f507bfd-442a-4a82-a7bd-bcbddedaed47" />
  
 ### My Account
  
-<p align="center"><img src="docs/screenshots/08-account.png" alt="Account page" width="900" /></p>
+<img width="1600" height="1515" alt="08-account" src="https://github.com/user-attachments/assets/6d81a07b-c149-475e-9efb-46a3b9a1ff6c" />
  
 ### Help and Contact
  
-<p align="center"><img src="docs/screenshots/09-help.png" alt="Help page" width="900" /></p>
+<img width="1600" height="1085" alt="09-help" src="https://github.com/user-attachments/assets/15074ae7-defa-486a-af06-1dc5882119ca" />
  
 ### Mobile view
  
-<p align="center"><img src="docs/screenshots/10-mobile.png" alt="Mobile layout" width="320" /></p>
+<img width="790" height="4636" alt="10-mobile" src="https://github.com/user-attachments/assets/5ed77968-fd37-457c-86c2-4bb0e0d868f2" />
  
 ## How the Recommendation Works
  
